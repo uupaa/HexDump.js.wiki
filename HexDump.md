@@ -24,6 +24,8 @@ HexDump(**source**:TypedArray|Array, **options**:Object = null):void は **sourc
 
 ## TypedArray and Array
 
+**source** には、Uin32Array, Uint16Array, Uint8Array と 数値要素からなる Array を指定できます。
+
 ```js
 HexDump( new Uint32Array([12354, 12356, 12358, 12360, 12362]) );
 
