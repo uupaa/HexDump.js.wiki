@@ -1,4 +1,4 @@
-HexDump.js は TypedArray をコンソールに HexDump するライブラリです。パターンにマッチする値に CSS スタイルを適用できます。
+HexDump.js は Array や TypedArray をコンソールに HexDump するライブラリです。パターンにマッチする値に CSS スタイルを適用できます。
 
 ```js
 HexDump([66, 68, 70, 72, 74]);
