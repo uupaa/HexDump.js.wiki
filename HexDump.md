@@ -9,16 +9,16 @@ see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#pu
 HexDump(**source**:TypedArray|Array, **options**:Object = null):void は **source** を console.log に ダンプします。
 
 - **source** の型(1byte, 2byte, 4byte)によって、ダンプ幅も変化します
-- **source** がArray の場合は 1byte の数値としてダンプします
-- **source** が 1byte型(Unit8Array)の場合は、右側に ASCII code を表示します
+- **source** が Array の場合は 1byte の数値としてダンプします
+- **source** が 1byte型(Unit8Array)の場合は、右側に ASCII コードダンプと適用した STYLE の一覧も表示します
 
 以下のオプションを指定できます
 
 | options                               |                   |
 |---------------------------------------|-------------------|
+| **options.title**:String = ""             | タイトルの指定  |
 | **options.begin**:UINT32 = 0              | ダンプ範囲の先頭を指定  |
 | **options.end**:UINT32 = source.length    | ダンプ範囲の末尾を指定  |
-| **options.radix**:UINT8 = 16              | 指数の指定 2 or 10 or 16 |
 | **options.style**:Object = null           | スタイル適用対象の指定   |
 
 
