@@ -89,7 +89,7 @@ HexDump(source, {
   style: {
     "first_start_code(00 00 00 01)": { values: [0x00, 0x00, 0x00, 0x01], begin: 0, end: 5, css: "font-weight:bold;color:blue" },
     "start_code(00 00 01)":          { values: [0x00, 0x00, 0x01],       begin: 4, css: "font-weight:bold;color:green" },
-    "AUD: access unit delimiter":    { values: [0x09, 0xF0],             css: "font-weight:bold;color:red" },
+    "access unit delimiter":         { values: [0x09, 0xF0],             css: "font-weight:bold;color:red" },
   }
 });
 ```
