@@ -8,4 +8,4 @@ HexDump([66, 68, 70, 72, 74]);
 > 000000 42 44 46 48 4a                                  BDFHJ
 ```
 
-![](https://gyazo.com/bb97426e67b0ec3a73fd1781220070cc.png)
+![](https://gyazo.com/327e87a299f3f74e03270bb9410858a9.png)
