@@ -82,21 +82,17 @@ HexDump(source, { begin: begin, end: end });
 **values** と **begin**, **end** は混在指定が可能です。
 
 ```js
-var source = new Uint8Array( mp4boxBinary );
+var source = new Uint8Array( byteStream );
 
 HexDump(source, {
-    style: {
-        values1: { css: "color:red",  values: [0xEA, 0xE6, 0xAA, 0xB0] },
-        values2: { css: "color:blue", values: [0x5E, 0x46, 0x43, 0x2C] },
-        range1:  { css: "color:green", begin: 8, end: 10 },
-        range2:  { css: "color:pink", begin: 20 },
-        // 23byte 以降に 0x50, 0x51, 0x52 があったら blue にする
-        valuesWithRange0x50: { css: "color:blue", begin: 23, values: [0x50] },
-        valuesWithRange0x51: { css: "color:blue", begin: 23, values: [0x51] },
-        valuesWithRange0x52: { css: "color:blue", begin: 23, values: [0x52] },
-    }
+  title: "MP4Muxer_mux",
+  style: {
+    "first_start_code(00 00 00 01)": { values: [0x00, 0x00, 0x00, 0x01], begin: 0, end: 5, css: "font-weight:bold;color:blue" },
+    "start_code(00 00 01)":          { values: [0x00, 0x00, 0x01],       begin: 4, css: "font-weight:bold;color:green" },
+    "AUD: access unit delimiter":    { values: [0x09, 0xF0],             css: "font-weight:bold;color:red" },
+  }
 });
 ```
 
-![](https://gyazo.com/bb97426e67b0ec3a73fd1781220070cc.png)
+![](https://gyazo.com/327e87a299f3f74e03270bb9410858a9.png)
 
