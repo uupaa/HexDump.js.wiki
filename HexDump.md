@@ -16,10 +16,10 @@ HexDump(**source**:TypedArray|Array, **options**:Object = null):void は **sourc
 
 | options                               |                   |
 |---------------------------------------|-------------------|
-| **options.title**:String = ""             | タイトルの指定  |
-| **options.begin**:UINT32 = 0              | ダンプ範囲の先頭を指定  |
-| **options.end**:UINT32 = source.length    | ダンプ範囲の末尾を指定  |
-| **options.style**:Object = null           | スタイル適用対象の指定   |
+| **options.title**:String = ""            | タイトルの指定  |
+| **options.begin**:UINT32 = 0             | ダンプ範囲の先頭を指定  |
+| **options.end**:UINT32 = source.length   | ダンプ範囲の末尾を指定  |
+| **options.rule**:Object = null           | スタイル適用ルールの指定   |
 
 
 ## TypedArray and Array
@@ -76,10 +76,10 @@ HexDump(source, { begin: begin, end: end });
 > 000010 69 73 6f 6d 69 73 6f 32 61 76 63 31 6d 70 34 31 isomiso2avc1mp41
 ```
 
-## Style
+## Rule
 
-**options.style** に Object を指定すると、**values** と一致する連続した数値や **begin** 〜 **end** で指定した区間にスタイルを適用できます。  
-**values** と **begin**, **end** は混在指定が可能です。
+**options.rule** を指定すると、**values** と一致する連続した数値や **begin** 〜 **end** で指定した区間にスタイルを適用できます。  
+**values** と **begin**, **end** は混在が可能です。
 
 ```js
 var source = new Uint8Array( byteStream );
@@ -87,12 +87,13 @@ var source = new Uint8Array( byteStream );
 HexDump(source, {
   title: "MP4Muxer_mux",
   style: {
-    "first_start_code(00 00 00 01)": { values: [0x00, 0x00, 0x00, 0x01], begin: 0, end: 5, css: "font-weight:bold;color:blue" },
-    "start_code(00 00 01)":          { values: [0x00, 0x00, 0x01],       begin: 4, css: "font-weight:bold;color:green" },
-    "access unit delimiter":         { values: [0x09, 0xF0],             css: "font-weight:bold;color:red" },
+    "first_start_code(00 00 00 01)": { values: [0x00, 0x00, 0x00, 0x01], begin: 0, end: 5, bold: true, style: "color:blue"  },
+    "start_code(00 00 01)":          { values: [0x00, 0x00, 0x01],       begin: 4,         bold: true, style: "color:green" },
+    "access unit delimiter":         { values: [0x09, 0xF0],                               bold: true, style: "color:red"   },
   }
 });
 ```
 
 ![](https://gyazo.com/327e87a299f3f74e03270bb9410858a9.png)
+
 
