@@ -19,19 +19,19 @@ HexDump(new Uint8Array(src8), {
 
 ```
 ▼ testHexDump_dumpStyle: 60 bytes
-┃   [1] values1
-┃   [2] values2
-┃   [3] range1
-┃   [4] range2
-┃   [5] valuesWithRange0x50
-┃   [6] valuesWithRange0x51
-┃   [7] valuesWithRange0x52
-ADDR    0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
------- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- ---- ASCII ----- --- RULE ----
-000000 ea e6 aa b0 5e 46 43 2c 58 69 d4 25 f0 e9 74 d5 ....^FC,Xi.%..t. [1][2][3]
-000010 34 16 4c 86 a8 0c ac a8 9f 99 5d e0 1a 93 65 88 4.L.......]...e. 
-000020 4a 3a 57 8b 50 6c 1b 37 76 8c 72 55 b3 ce f3 50 J:W.Pl.7v.rU...P [4][5]
-000030 74 51 b2 b9 b9 76 c4 94 29 52 16 a8             tQ...v..)R..     [4][6][7]
+┃    [1] values1
+┃    [2] values2
+┃    [3] range1
+┃    [4] range2
+┃    [5] valuesWithRange0x50
+┃    [6] valuesWithRange0x51
+┃    [7] valuesWithRange0x52
+  ADDR    0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
+  ------ -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- ---- ASCII ----- --- RULE ----
+  000000 ea e6 aa b0 5e 46 43 2c 58 69 d4 25 f0 e9 74 d5 ....^FC,Xi.%..t. [1][2][3]
+  000010 34 16 4c 86 a8 0c ac a8 9f 99 5d e0 1a 93 65 88 4.L.......]...e. 
+  000020 4a 3a 57 8b 50 6c 1b 37 76 8c 72 55 b3 ce f3 50 J:W.Pl.7v.rU...P [4][5]
+  000030 74 51 b2 b9 b9 76 c4 94 29 52 16 a8             tQ...v..)R..     [4][6][7]
 ```
 
 ![](https://gyazo.com/d17a906af6ff00211c04209507a56da8.png)
