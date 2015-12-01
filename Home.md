@@ -19,14 +19,13 @@ HexDump(new Uint8Array(src8), {
 
 ```
 ▼ testHexDump_dumpStyle: 60 bytes
-┃
-┃[1] values1
-┃[2] values2
-┃[3] range1
-┃[4] range2
-┃[5] valuesWithRange0x50
-┃[6] valuesWithRange0x51
-┃[7] valuesWithRange0x52
+┃   [1] values1
+┃   [2] values2
+┃   [3] range1
+┃   [4] range2
+┃   [5] valuesWithRange0x50
+┃   [6] valuesWithRange0x51
+┃   [7] valuesWithRange0x52
 ADDR    0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
 ------ -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- ---- ASCII ----- --- RULE ----
 000000 ea e6 aa b0 5e 46 43 2c 58 69 d4 25 f0 e9 74 d5 ....^FC,Xi.%..t. [1][2][3]
