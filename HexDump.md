@@ -81,12 +81,17 @@ HexDump(source, { begin: begin, end: end });
 **options.rule** を指定すると、**values** と一致する連続した数値や **begin** 〜 **end** で指定した区間にスタイルを適用できます。  
 **values** と **begin**, **end** は混在が可能です。
 
+- rule
+  - `bold` を指定すると `font-weight:bold` が適用されます
+  - `style` を指定すると CSSStyleText が適用されます
+  - 複数のスタイルを重ね掛けできます
+
 ```js
 var source = new Uint8Array( byteStream );
 
 HexDump(source, {
   title: "MP4Muxer_mux",
-  style: {
+  rule: {
     "first_start_code(00 00 00 01)": { values: [0x00, 0x00, 0x00, 0x01], begin: 0, end: 5, bold: true, style: "color:blue"  },
     "start_code(00 00 01)":          { values: [0x00, 0x00, 0x01],       begin: 4,         bold: true, style: "color:green" },
     "access unit delimiter":         { values: [0x09, 0xF0],                               bold: true, style: "color:red"   },
