@@ -1,8 +1,10 @@
 ## Namespace
 
-Spec exists into the WebModule namespace.
-see: [publish to global](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global)
+Entity of HexDump module is located in the global.WebModule.HexDump.  
+If you want [publish to global namespace](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global).
 
+> HexDump モジュールの実体は、global.WebModule.HexDump にあります。
+> global 名前空間に直接公開する事もできます (global.HexDump としてもアクセス可能になります)
 
 ## HexDump
 
